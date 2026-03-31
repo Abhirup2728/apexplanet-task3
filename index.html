@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task 3 - Advanced Web App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Abhirup.dev</h1>
+</header>
+
+<nav>
+  <ul>
+    <li>Home</li>
+    <li>Quiz</li>
+    <li>API</li>
+  </ul>
+</nav>
+
+<main class="container">
+
+  <!-- QUIZ SECTION -->
+  <section class="card">
+    <h2>Quiz App</h2>
+
+    <p id="question"></p>
+
+    <div id="options"></div>
+
+    <button onclick="prevQuestion()">Previous</button>
+    <button onclick="nextQuestion()">Next</button>
+
+    <p id="score"></p>
+  </section>
+
+  <!-- API SECTION -->
+  <section class="card">
+    <h2>Random Joke 😂</h2>
+
+    <p id="joke">Click button to load joke</p>
+
+    <button onclick="getJoke()">Get Joke</button>
+  </section>
+
+</main>
+
+<footer>
+  <p>Task 3 - ApexPlanet Internship</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
